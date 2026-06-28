@@ -1,0 +1,18 @@
+# L1000FWD Query Tool - Requirements
+# ====================================
+# 
+# Setup:
+#   conda create -n l1000fwd python=3.10
+#   conda activate l1000fwd
+#   pip install -r requirements.txt
+#
+# Usage:
+#   python l1000fwd_query.py --degs my_degs.csv --output results.csv
+
+# Core dependencies
+requests>=2.28.0
+pandas>=1.5.0
+matplotlib==3.10.3
+
+# Optional: for better progress display
+tqdm>=4.64.0

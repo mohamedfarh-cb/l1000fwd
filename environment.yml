@@ -1,0 +1,10 @@
+name: l1000fwd
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - requests>=2.28.0
+    - pandas>=1.5.0
+    - matplotlib==3.10.3

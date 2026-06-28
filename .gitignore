@@ -1,0 +1,12 @@
+# Claude
+.claude/
+
+# Results
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
